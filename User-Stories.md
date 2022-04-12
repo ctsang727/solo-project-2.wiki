@@ -75,7 +75,7 @@
 ## Deleting Projects:
 >
  As a logged in user I want to be able to delete any project I have previously created
- > **When I'm on the /app or /project/:id page, and have my annotation selected:**
+ > **When I'm on the /app or /project/:id page:**
  > * I can delete any of the tasks I have 
  >   * So I can not have it be viewed anymore if I don't need to remember that task anymore
 
